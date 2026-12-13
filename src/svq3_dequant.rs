@@ -527,7 +527,7 @@ pub const fn apply_luma_transform_rows(block: [i32; 16]) -> [i32; 16] {
 /// per-coefficient dequant step ([`dequantize_coefficient`]); equivalently the
 /// composition could be written `(M · X) · M^T` (columns then rows) — the two
 /// orderings agree exactly for integer matrix multiplication, which the
-/// [`tests`] module corroborates.
+/// `tests` module corroborates.
 ///
 /// The input `block` is laid out row-major (`block[r * 4 + c]` = sample at row
 /// `r`, column `c`); the returned `[i32; 16]` is laid out the same way.

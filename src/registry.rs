@@ -303,7 +303,7 @@ impl Decoder for Svq1DecoderHandle {
 /// lattice (spec/02 §2.2) — the exact inverse of
 /// [`crate::svq1_plane::Svq1DecodedFrame::to_video_frame_420`]'s
 /// doubling. The first frame (and every
-/// [`Svq1EncoderHandle::keyframe_interval`]-th after it) is coded
+/// `Svq1EncoderHandle::keyframe_interval`-th after it) is coded
 /// intra via the λ-tree ([`crate::svq1_enc_tree`]); the rest are
 /// P-frames through [`crate::svq1_enc_inter::encode_inter_frame`],
 /// chained on the decoder-authoritative reconstruction.

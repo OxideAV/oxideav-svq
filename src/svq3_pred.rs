@@ -39,7 +39,7 @@
 //! ## Open work
 //!
 //! * The numeric intra-prediction-mode value (`0..=4` in
-//!   [`crate::svq3_mb::INTRA_PRED_TABLE`]) that selects this
+//!   `crate::svq3_mb::INTRA_PRED_TABLE`) that selects this
 //!   predictor is NOT pinned in `docs/video/svq3/` — the wiki names
 //!   the predictor ("diagonal down") without binding it to a mode
 //!   number. The dispatch table that routes a resolved mode to a

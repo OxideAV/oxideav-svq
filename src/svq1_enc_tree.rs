@@ -29,7 +29,7 @@
 //! (spec/03 §3.5.1): all L=5 decisions are emitted before any L=4
 //! entry, and within a level entries appear in queue order, each leaf
 //! payload inline right after its decision bit — exactly where
-//! [`crate::svq1_plane::decode_mb_block_tree`] consumes them.
+//! `crate::svq1_plane::decode_mb_block_tree` consumes them.
 
 use crate::svq1_blocktree::{Svq1Level, subdivide};
 use crate::svq1_codebook::{SVQ1_VLC_INTER_MEAN, SVQ1_VLC_INTRA_MEAN};

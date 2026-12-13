@@ -32,8 +32,8 @@
 //! ## L=4 / L=5 status
 //!
 //! No codebook exists at L=4 (16×8) or L=5 (16×16) in this build —
-//! see [`docs/video/svq1/spec/14.10-codebook-L4.md`] and
-//! [`docs/video/svq1/spec/14.11-codebook-L5.md`]. The block-shape LUT
+//! see `docs/video/svq1/spec/14.10-codebook-L4.md` and
+//! `docs/video/svq1/spec/14.11-codebook-L5.md`. The block-shape LUT
 //! at descriptor offset `+0x14` caps quantised block sizes to L=0..L=3
 //! (no entry exceeds 4); see
 //! [`Svq1Level::codebook_bytes_per_half`] for the codebook size

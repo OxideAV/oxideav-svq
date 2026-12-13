@@ -413,7 +413,7 @@ impl Svq1DecodedFrame {
 ///
 /// Returns [`Error::NotImplemented`] for P / B frames (the inter
 /// plane walk needs the reference frame — see
-/// [`crate::svq1_frame`]-level decode in the registry layer).
+/// `crate::svq1_frame`-level decode in the registry layer).
 pub fn decode_intra_frame(bytes: &[u8]) -> Result<Svq1DecodedFrame> {
     let header = parse_frame_header(bytes)?;
     if header.picture_type != Svq1PictureType::Intra {

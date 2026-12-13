@@ -195,11 +195,9 @@ pub const SVQ1_U16_PARAM_TABLE_VMA: u32 = 0x67dc_9d00;
 /// `{0x0010, 0x0020, 0x0028, 0x0048, 0x0084, 0x0081, 0x0001, 0x0002, ...}`
 /// arranged in groups". The closed set actually attested across the
 /// 512 entries (sorted ascending) is given here; the
-/// [`u16_param_table_values_are_in_allowed_set`] lib test confirms
+/// `u16_param_table_values_are_in_allowed_set` lib test confirms
 /// every word in the table belongs to this set, so a future docs
 /// revision that adds an out-of-set value fails the build.
-///
-/// [`u16_param_table_values_are_in_allowed_set`]: super::tests::u16_param_table_values_are_in_allowed_set
 pub const SVQ1_U16_PARAM_TABLE_ALLOWED_VALUES: [u16; 16] = [
     0x0000, 0x0001, 0x0002, 0x0010, 0x0014, 0x0020, 0x0028, 0x0048, 0x0068, 0x0081, 0x0082, 0x0084,
     0x0101, 0x0102, 0x0181, 0x0182,
