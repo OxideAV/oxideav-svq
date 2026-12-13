@@ -4,9 +4,8 @@
 
 Pure-Rust Sorenson Video (SVQ1 / SVQ3) codec for the
 [oxideav](https://github.com/OxideAV/oxideav-workspace) framework.
-Implemented from the clean-room specifications staged under
-[`docs/video/svq1/`](../../docs/video/svq1/) and
-[`docs/video/svq3/`](../../docs/video/svq3/).
+Implemented from the clean-room specifications under `docs/video/svq1/`
+and `docs/video/svq3/` in the separate reference checkout.
 
 ## Status
 
