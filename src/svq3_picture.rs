@@ -807,8 +807,8 @@ mod tests {
         assert!(right.left_available);
         assert!(!right.above_available);
         // MB0 right column = samples at x=15: value (15 + y).
-        for y in 0..MB_LUMA_DIM {
-            assert_eq!(right.leftcol[y], (15 + y) as u8);
+        for (y, &sample) in right.leftcol[..MB_LUMA_DIM].iter().enumerate() {
+            assert_eq!(sample, (15 + y) as u8);
         }
     }
 
@@ -835,8 +835,8 @@ mod tests {
         assert!(mb.above_available);
         assert!(mb.left_available);
         // above[x] = top_right bottom row value (200 + x).
-        for x in 0..MB_LUMA_DIM {
-            assert_eq!(mb.above[x], (200 + x) as u8);
+        for (x, &sample) in mb.above[..MB_LUMA_DIM].iter().enumerate() {
+            assert_eq!(sample, (200 + x) as u8);
         }
         // corner = top_left pixel at (15, 15) = 100 + 15 = 115.
         assert_eq!(mb.corner, 115);
@@ -858,8 +858,8 @@ mod tests {
         pic.bind_chroma_neighbours(pos1, ChromaSelect::Cb, &mut right);
         assert!(right.left_available);
         // Cb left column = MB0 right column (x=7): value 50 + 7 + y.
-        for y in 0..CHROMA_PLANE_DIM {
-            assert_eq!(right.leftcol[y], (50 + 7 + y) as u8);
+        for (y, &sample) in right.leftcol[..CHROMA_PLANE_DIM].iter().enumerate() {
+            assert_eq!(sample, (50 + 7 + y) as u8);
         }
 
         // Cr was never written, so binding from Cr gives zeroed neighbours
